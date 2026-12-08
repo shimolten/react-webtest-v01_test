@@ -32,7 +32,8 @@ export default function HeroBanner({ show }) {
 
         <p className="hero-summary"> {summary} </p>
         <div className="hero-buttons">
-          <button class="btn btn-secondary" onClick={() => {window.location.href = '/ShowDetail.html';}}>ⓘ 詳細情報</button>
+           {/* 現在はShowDetail.htmlに遷移していますが、静的HTMLではなく、React の画面遷移を使用してください */}
+          <button className="btn btn-secondary" onClick={() => {window.location.href = '/ShowDetail.html';}}>ⓘ 詳細情報</button>
         </div>
       </div>
     </section>
