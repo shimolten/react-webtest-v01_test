@@ -16,7 +16,7 @@
 ターミナル（Windowsの場合は PowerShell やコマンドプロンプト、Macの場合は ターミナル）を開き、任意のディレクトリで以下のコマンドを実行します。
 
 ```
-git clone [https://github.com/shimolten/react-webtest-v01_test.git](https://github.com/shimolten/react-webtest-v01_test.git)
+it clone https://github.com/shimolten/react-webtest-v01_test.git
 cd react-webtest-v01_test
 ```
 
