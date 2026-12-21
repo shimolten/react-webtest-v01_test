@@ -11,13 +11,13 @@ export default function ShowDetail() {
   if (error) return <div className="error-message"><p>{error}</p></div>;
   if (!show) return null;
 
-  {/* 概要(summary)にはHTMLタグが含まれるためタグを除去しています */}
+  {/*  TVMaze APIの概要(summary)にはHTMLタグが含まれるためタグを除去しています。以下の条件文はこのままにしておいてください(実装不要)*/}
   const cleanSummary = show.summary
     ? show.summary.replace(/<\/?[^>]+(>|$)/g, "")
     : "このテレビ番組の概要はまだ登録されていません。";
 
 
-  {/* 画像が無い場合　noImageを出力する処理を以下記載してください */}
+  {/* 画像が無い場合　importしているnoImageの画像を出力する処理を以下記載してください */}
 
 
   return (
